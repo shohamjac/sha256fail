@@ -1,6 +1,6 @@
 # sha_front
 
-The frontend of sha256.fail: for each problem the qubit–Toffoli Pareto front and the
+The frontend of sha256fail: for each problem the qubit–Toffoli Pareto front and the
 leaderboard, and pages explaining the tasks, quantum Bitcoin mining, how to submit and how
 verification works.
 

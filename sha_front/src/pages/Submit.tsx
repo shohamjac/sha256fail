@@ -26,7 +26,7 @@ export function Submit(): ReactElement {
         about a minute and one of the Bitcoin mining baseline about four.
       </p>
       <pre><code>{`git clone ${REPO_URL}
-cd sha256.fail/sha256_verifier
+cd sha256fail/sha256_verifier
 uv sync --locked
 uv run sha-verify run path/to/circuit.kmb
 uv run sha-verify pack path/to/circuit.kmb --rm`}</code></pre>

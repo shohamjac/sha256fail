@@ -7,7 +7,7 @@ declare global {
 
 /**
  * The URL a page view is reported under. GA drops everything after the #, so the route is
- * turned into a path: `#/rules` on `/sha256.fail/` becomes `/sha256.fail/rules`.
+ * turned into a path: `#/rules` on `/sha256fail/` becomes `/sha256fail/rules`.
  */
 export function pageLocation(origin: string, pathname: string, route: string): string {
   return origin + pathname.replace(/\/(index\.html)?$/, '') + (route.replace(/^#/, '') || '/');

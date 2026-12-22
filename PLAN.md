@@ -1,4 +1,4 @@
-# sha256.fail — plan
+# sha256fail — plan
 
 Date: 2026-11-14. Supersedes `preplan_codex.md` (see §10 for what I kept and what I changed).
 
@@ -26,7 +26,7 @@ Kickmix simulator, with a qubit–Toffoli Pareto front and leaderboard in the st
 | D5 | Layout | `sha256_verifier/` (backend), `sha_front/` (frontend), `submissions/example/` |
 | D6 | Output register | Starts at \|0⟩, ends holding the digest. Behaviour on a non-zero `digest` register is unspecified and untested, so circuits may use those 256 qubits as workspace. |
 
-| D15 | Name | sha256.fail (domain availability not checked) |
+| D15 | Name | sha256fail (no domain bought: the site stays on GitHub Pages) |
 | D16 | Literature results | No unverified markers on the chart. A published construction appears only once it has been rebuilt as a Kickmix circuit for this contract and passed the verifier like any other submission. Deferred until after launch. |
 | D17 | Reaction-depth track | A second ranking of the same circuits, toggled on the leaderboard page: C is replaced by D, Kickmix 1.0.0's `Circuit.reaction_depth()`, and scored Q × D. Same problem and receipt format (receipts already record D), no re-verification. D is taken from Kickmix as is, without an independent cross-check; a test pins Kickmix's rule on known circuits so an upgrade cannot change it unnoticed. On the site the toggle switches the chart, tiles, ranking, Pareto badges, record history and which configuration of a group is listed. Decided 2026-11-14. |
 

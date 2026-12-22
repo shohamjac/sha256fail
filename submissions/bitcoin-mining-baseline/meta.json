@@ -1,7 +1,7 @@
 {
   "name": "Baseline",
   "authors": [
-    "sha256.fail"
+    "sha256fail"
   ],
   "kind": "baseline",
   "problem": "bitcoin-mining-v1",

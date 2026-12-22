@@ -1,7 +1,7 @@
 {
   "name": "Folded first rounds",
   "authors": [
-    "sha256.fail"
+    "sha256fail"
   ],
   "kind": "submission",
   "problem": "sha256-compress-v1",

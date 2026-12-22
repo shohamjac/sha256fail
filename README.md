@@ -1,6 +1,6 @@
-# sha256.fail
+# sha256fail
 
-**[shohamjac.github.io/sha256.fail](https://shohamjac.github.io/sha256.fail/)**
+**[shohamjac.github.io/sha256fail](https://shohamjac.github.io/sha256fail/)**
 
 A public benchmark for quantum circuits that compute SHA-256. Submissions are circuit files;
 a verifier built on Google's [Kickmix](https://github.com/quantumlib/Qualtran/tree/main/kickmix)

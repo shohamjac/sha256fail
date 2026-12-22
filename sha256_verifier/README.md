@@ -1,6 +1,6 @@
 # sha-verifier
 
-The backend of sha256.fail: checks that a Kickmix circuit computes a hash function and
+The backend of sha256fail: checks that a Kickmix circuit computes a hash function and
 measures its cost. It knows nothing about leaderboards or the website; its only output is
 a receipt.
 

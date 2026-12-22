@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://sha256.fail/schema/receipt.schema.json",
+  "$id": "https://github.com/shohamjac/sha256fail/blob/main/sha256_verifier/schema/receipt.schema.json",
   "title": "Verification receipt",
   "description": "The result of verifying one circuit against one problem. Everything except `run` is reproduced exactly by re-running with the same circuit, problem, salt and number of random shots.",
   "type": "object",
