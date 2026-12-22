@@ -355,8 +355,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "e53c14a19ccbe95521f636577114e4b043eeb66547175027bf950bd9eeb4eb5e",
-        "seed": "92a4b7740a2b9cb235976fdd5c8e56b538bd8c21d7eb4ae51ab0e9467c597528",
+        "salt": "37222bcb398bddda3ce902957430df1ebbd8128810c4a8f5542c7af9b3ed411b",
+        "seed": "f29a5ef4914f1b1e4a0b0b2c84bb010ffd9a0f3c50dff63e1eadedd9ac1e23ae",
         "directed_shots": 2848,
         "random_shots": 1048576,
         "full_strength": true,
@@ -376,7 +376,7 @@
       "submission": {
         "name": "Baseline",
         "authors": [
-          "sha256.fail"
+          "sha256fail"
         ],
         "kind": "baseline",
         "problem": "bitcoin-mining-v1",
@@ -385,13 +385,13 @@
         "source": "build.py"
       },
       "run": {
-        "started_at": "2026-11-23T07:51:59+00:00",
-        "elapsed_seconds": 122.499,
+        "started_at": "2026-12-22T12:32:07+00:00",
+        "elapsed_seconds": 109.714,
         "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
         "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.0.0-1017-azure-x86_64-with-glibc2.39",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     },
@@ -507,8 +507,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "3136c245896461ecb438ac8aab38d12ebc51c7b70d90dd859f5c65df7117d7f6",
-        "seed": "c1c32f16a5ccbde5379d7e9d505363e6365560a69931ee2d2f16c9caa36be64e",
+        "salt": "80e9bb1e907c72bdff35c5baf44633446966af4c042a8dc6660d38c6180127c0",
+        "seed": "b8f19cbd0ec9e56f1a6bc735d0a03f8ccf906fab1f567e224d6a564225ee4650",
         "directed_shots": 2848,
         "random_shots": 1048576,
         "full_strength": true,
@@ -533,20 +533,20 @@
         "kind": "literature",
         "problem": "bitcoin-mining-v1",
         "path": "submissions/literature-kardashev-cdkm",
-        "description": "Reconstruction of the mining oracle of 'Kardashev scale Quantum Computing for Bitcoin Mining' in its baseline configuration: CDKM ripple-carry adders on one carry ancilla, Ch with one Toffoli per bit and Maj with two, erased by measurement, seven additions per round and three per schedule step, and a 256-bit comparison in 32-bit CDKM slices. The paper hashes a header (three compressions) and gives a gate ledger, not a circuit; this is that design extended to the five compressions of this problem, with a state register per compression and the one message ring rewound between them. Rebuilt by sha256.fail from the paper's Appendix A; the estimator it cites was not public.",
+        "description": "Reconstruction of the mining oracle of 'Kardashev scale Quantum Computing for Bitcoin Mining' in its baseline configuration: CDKM ripple-carry adders on one carry ancilla, Ch with one Toffoli per bit and Maj with two, erased by measurement, seven additions per round and three per schedule step, and a 256-bit comparison in 32-bit CDKM slices. The paper hashes a header (three compressions) and gives a gate ledger, not a circuit; this is that design extended to the five compressions of this problem, with a state register per compression and the one message ring rewound between them. Rebuilt by sha256fail from the paper's Appendix A; the estimator it cites was not public.",
         "source": "build.py",
         "group": "Kardashev",
         "reference": "https://arxiv.org/abs/2603.25519",
-        "reconstructed_by": "sha256.fail"
+        "reconstructed_by": "sha256fail"
       },
       "run": {
-        "started_at": "2026-12-22T11:56:10+00:00",
-        "elapsed_seconds": 48.187,
+        "started_at": "2026-12-22T12:41:11+00:00",
+        "elapsed_seconds": 46.199,
         "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
         "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     },
@@ -670,8 +670,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "066c6d39d95a5636c9b8394b4003c612b5e34585356683bf385fc4c77063b81e",
-        "seed": "7fa13a7d47d6d8534abbc91032be06016c7f7dc105bb35c4b45f9631aa9d95cc",
+        "salt": "35207bc1af42f4dd0b28d82b5ea16daa383797c6f3f1029b455cd6dc7fd158af",
+        "seed": "90a2eb0a7b92ea009f201359701eaee9a858d2f2e4e5851d370f7ff3d4610aed",
         "directed_shots": 2848,
         "random_shots": 1048576,
         "full_strength": true,
@@ -691,7 +691,7 @@
       "submission": {
         "name": "Measured-away states",
         "authors": [
-          "sha256.fail"
+          "sha256fail"
         ],
         "kind": "submission",
         "problem": "bitcoin-mining-v1",
@@ -700,13 +700,13 @@
         "source": "build.py"
       },
       "run": {
-        "started_at": "2026-11-23T10:01:33+00:00",
-        "elapsed_seconds": 220.185,
+        "started_at": "2026-12-22T12:35:25+00:00",
+        "elapsed_seconds": 166.106,
         "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
         "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.0.0-1017-azure-x86_64-with-glibc2.39",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     },
@@ -971,8 +971,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "297a8b91933bf44e181710dad16240773976dba80370db99a1779d855d4cfa6c",
-        "seed": "6f06ad668c4c4e4214eb528f7c22865b2af2e03c0b43290445e783991fb8019e",
+        "salt": "b4e23535fbcd094d9fba3c2ec74ee293b48ed3a6ffd01644b9fb2c06fbc61cc7",
+        "seed": "9de1d73d17da8452e2faa20877b5bc18b4f77e74be34e5fc825d4a28361f6291",
         "directed_shots": 1179,
         "random_shots": 1048576,
         "full_strength": true,
@@ -992,7 +992,7 @@
       "submission": {
         "name": "Trimmed constants and tail",
         "authors": [
-          "sha256.fail"
+          "sha256fail"
         ],
         "kind": "submission",
         "problem": "sha256-compress-v1",
@@ -1001,13 +1001,13 @@
         "source": "build.py"
       },
       "run": {
-        "started_at": "2026-11-14T17:08:00+00:00",
-        "elapsed_seconds": 12.948,
+        "started_at": "2026-12-22T12:42:34+00:00",
+        "elapsed_seconds": 10.387,
         "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
         "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.0.0-1017-azure-x86_64-with-glibc2.39",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     },
@@ -1112,8 +1112,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "f5329180e44d6ee545de3be0435f3c9459ef585474c83d14652a8ecd941d64e2",
-        "seed": "2a93bfe5513ac9e073177a3ed9f590abed0e5e49c617d850b4a2f7fd8a43bc46",
+        "salt": "a2690c55c34fb214792cd71c7abcc27c543c7fa8924e1171079ab08993be5493",
+        "seed": "a2fe695a5452408ae3c444358503f8c94b556df77b532cf7838a3cf1cd0b4939",
         "directed_shots": 1179,
         "random_shots": 1048576,
         "full_strength": true,
@@ -1138,21 +1138,21 @@
         "kind": "literature",
         "problem": "sha256-compress-v1",
         "path": "submissions/literature-qsha256",
-        "description": "Reconstruction of the garbage-free SHA-256 circuit of the qSHA256 project in its default architecture (Cuccaro adder, rolling schedule, serial rounds, full uncomputation). X, CNOT and Toffoli only, no measurement. Rebuilt by sha256.fail from the project's source at commit 741fe86; the project's own code was not run.",
+        "description": "Reconstruction of the garbage-free SHA-256 circuit of the qSHA256 project in its default architecture (Cuccaro adder, rolling schedule, serial rounds, full uncomputation). X, CNOT and Toffoli only, no measurement. Rebuilt by sha256fail from the project's source at commit 741fe86; the project's own code was not run.",
         "source": "build.py",
         "group": "qSHA256",
         "reference": "https://github.com/icedmoca/qSHA256",
         "reference_commit": "741fe86b4ebdeac97c41fe0058db1985d723d6e1",
-        "reconstructed_by": "sha256.fail"
+        "reconstructed_by": "sha256fail"
       },
       "run": {
-        "started_at": "2026-11-14T10:59:51+00:00",
-        "elapsed_seconds": 2.471,
-        "workers": 128,
+        "started_at": "2026-12-22T12:41:58+00:00",
+        "elapsed_seconds": 9.656,
+        "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
-        "python_version": "3.13.9",
+        "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.1.3-2-cachyos-x86_64-with-glibc2.43",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     },
@@ -1413,8 +1413,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "9926d15ad67eeda50e9fcb4ff711275e2632b6ec09df8eac2ece057324787163",
-        "seed": "fc0b92675a4e6713afac04bd18f5083725709bc05825e31287e1e5e8c9c0d0d2",
+        "salt": "682ccc83b5dd757752dc72cae185e7f9107f843f336d68c32394d27d718ece2e",
+        "seed": "68cb32814203875d89d6205fcaf414e6dbf99196d1a48339a20384b167efa627",
         "directed_shots": 1179,
         "random_shots": 1048576,
         "full_strength": true,
@@ -1434,7 +1434,7 @@
       "submission": {
         "name": "Folded first rounds",
         "authors": [
-          "sha256.fail"
+          "sha256fail"
         ],
         "kind": "submission",
         "problem": "sha256-compress-v1",
@@ -1443,13 +1443,13 @@
         "source": "build.py"
       },
       "run": {
-        "started_at": "2026-11-14T13:09:10+00:00",
-        "elapsed_seconds": 16.245,
+        "started_at": "2026-12-22T12:40:09+00:00",
+        "elapsed_seconds": 13.607,
         "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
         "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.0.0-1017-azure-x86_64-with-glibc2.39",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     },
@@ -1483,8 +1483,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "0c26f7e47606860a300f902c852dbaa65cb8c3c1c03ae965a27666869ca55495",
-        "seed": "cf31aa9c082ee3fe2083f5b402e7837460f75502ddf25b0a63dd9c6497f9ec92",
+        "salt": "b12bddfdbf31c8173ee29e2f4d4ee7cd835a7687590f3bdce622aa8388608f5d",
+        "seed": "f30b5d9b98a512911a4bb66826f377a07214e40f1cf93234631405b6085b578a",
         "directed_shots": 1179,
         "random_shots": 1048576,
         "full_strength": true,
@@ -1509,21 +1509,21 @@
         "kind": "literature",
         "problem": "sha256-compress-v1",
         "path": "submissions/literature-qsha256-measured",
-        "description": "Reconstruction of the garbage-free SHA-256 circuit of the qSHA256 project in its lowest-cost configuration: every Toffoli is a temporary AND, computed once and removed by measurement (Gidney adder, rolling schedule, serial rounds, full uncomputation). Rebuilt by sha256.fail from the project's source at commit 741fe86; the project's own code was not run.",
+        "description": "Reconstruction of the garbage-free SHA-256 circuit of the qSHA256 project in its lowest-cost configuration: every Toffoli is a temporary AND, computed once and removed by measurement (Gidney adder, rolling schedule, serial rounds, full uncomputation). Rebuilt by sha256fail from the project's source at commit 741fe86; the project's own code was not run.",
         "source": "build.py",
         "group": "qSHA256",
         "reference": "https://github.com/icedmoca/qSHA256",
         "reference_commit": "741fe86b4ebdeac97c41fe0058db1985d723d6e1",
-        "reconstructed_by": "sha256.fail"
+        "reconstructed_by": "sha256fail"
       },
       "run": {
-        "started_at": "2026-11-14T10:59:54+00:00",
-        "elapsed_seconds": 3.758,
-        "workers": 128,
+        "started_at": "2026-12-22T12:42:09+00:00",
+        "elapsed_seconds": 16.109,
+        "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
-        "python_version": "3.13.9",
+        "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.1.3-2-cachyos-x86_64-with-glibc2.43",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     },
@@ -1779,8 +1779,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "d1feaf35b6e7e962017d84c1fd0fc19edd120c28e0b82e3c797d04b6d37a9fb9",
-        "seed": "8db63dc3b1efbdca5a293ea380e315ab9f93598364dd9630816eb223cbf8c92a",
+        "salt": "87b2fcff6da90c7221d3c7129f98d82e016b109a1bc5a0a74de47db3b6b41972",
+        "seed": "67d4f1e308ceb7c4da836adc9c117fef51449675bddca464690730447e5ef1a7",
         "directed_shots": 1179,
         "random_shots": 1048576,
         "full_strength": true,
@@ -1800,7 +1800,7 @@
       "submission": {
         "name": "Compute, copy, uncompute",
         "authors": [
-          "sha256.fail"
+          "sha256fail"
         ],
         "kind": "baseline",
         "problem": "sha256-compress-v1",
@@ -1809,13 +1809,13 @@
         "source": "build.py"
       },
       "run": {
-        "started_at": "2026-11-14T10:26:09+00:00",
-        "elapsed_seconds": 3.856,
-        "workers": 128,
+        "started_at": "2026-12-22T12:39:34+00:00",
+        "elapsed_seconds": 20.337,
+        "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
-        "python_version": "3.13.9",
+        "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.1.3-2-cachyos-x86_64-with-glibc2.43",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     },
@@ -1995,8 +1995,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "cfacab753387d54bb6ff677d3de2da044e73bf4b740b1e8ec96a5b0d50bd5000",
-        "seed": "31ca0f6e48a4e02ba27856473d5eb534ce66d8b223ab05628868a7a150222354",
+        "salt": "e819469d0661f308d890325c7b0b3411e225c3653c4883b0b4566aac3d7b160b",
+        "seed": "e4190bee8e78ade7d71610155322af8fea5e3ff923c2028537c647717195ab52",
         "directed_shots": 1179,
         "random_shots": 1048576,
         "full_strength": true,
@@ -2016,7 +2016,7 @@
       "submission": {
         "name": "Low-qubit adder",
         "authors": [
-          "sha256.fail"
+          "sha256fail"
         ],
         "kind": "baseline",
         "problem": "sha256-compress-v1",
@@ -2025,13 +2025,13 @@
         "source": "build.py"
       },
       "run": {
-        "started_at": "2026-11-14T10:26:07+00:00",
-        "elapsed_seconds": 1.793,
-        "workers": 128,
+        "started_at": "2026-12-22T12:42:26+00:00",
+        "elapsed_seconds": 7.918,
+        "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
-        "python_version": "3.13.9",
+        "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.1.3-2-cachyos-x86_64-with-glibc2.43",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     },
@@ -2071,8 +2071,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "86dac6b2929960a32c47da27d8e7e4323a7f502141dfba85ee2c8011a7091d41",
-        "seed": "9a58ab04c42715f121ce28c8f8019b55ebce2bf792c91c44d84de3b3fdec4a31",
+        "salt": "3bab1ab6fcd361835324d79d1e7895da7abc109f5354f76a85de22627c559cb9",
+        "seed": "fe09a9af89d4dda41dcff42b668eb31dfef402146f8aa6d99ce0274b654eb7d0",
         "directed_shots": 1179,
         "random_shots": 1048576,
         "full_strength": true,
@@ -2092,7 +2092,7 @@
       "submission": {
         "name": "Baseline",
         "authors": [
-          "sha256.fail"
+          "sha256fail"
         ],
         "kind": "baseline",
         "problem": "sha256-compress-v1",
@@ -2101,13 +2101,13 @@
         "source": "build.py"
       },
       "run": {
-        "started_at": "2026-11-14T10:26:04+00:00",
-        "elapsed_seconds": 2.316,
-        "workers": 128,
+        "started_at": "2026-12-22T12:39:55+00:00",
+        "elapsed_seconds": 13.315,
+        "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
-        "python_version": "3.13.9",
+        "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.1.3-2-cachyos-x86_64-with-glibc2.43",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     },
@@ -2213,8 +2213,8 @@
       },
       "verification": {
         "sampling": "v1",
-        "salt": "015ebc3de543e4ff3fd66669abd9427dcf7ff03263823427482cd9c47378ec94",
-        "seed": "18f61a0e37bf0b4fb724efef066d28368db54ba3139a817fbb2d57908cc6ff6e",
+        "salt": "416f49670ea8cc490becde385ac30b4681644620b5927995c7a247a8dd6eced4",
+        "seed": "6efa919c690aee2a5b52ff94f132c4467a54fa1620a5d5896892d8967be9952c",
         "directed_shots": 1179,
         "random_shots": 1048576,
         "full_strength": true,
@@ -2234,7 +2234,7 @@
       "submission": {
         "name": "Zero scratch",
         "authors": [
-          "sha256.fail"
+          "sha256fail"
         ],
         "kind": "submission",
         "problem": "sha256-compress-v1",
@@ -2243,13 +2243,13 @@
         "source": "build.py"
       },
       "run": {
-        "started_at": "2026-11-14T18:01:22+00:00",
-        "elapsed_seconds": 10.825,
+        "started_at": "2026-12-22T12:42:46+00:00",
+        "elapsed_seconds": 10.754,
         "workers": 4,
         "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
         "python_version": "3.13.18",
         "numpy_version": "2.5.4",
-        "platform": "Linux-7.0.0-1017-azure-x86_64-with-glibc2.39",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
         "machine": "x86_64"
       }
     }

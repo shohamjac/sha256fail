@@ -37,8 +37,8 @@
   },
   "verification": {
     "sampling": "v1",
-    "salt": "e53c14a19ccbe95521f636577114e4b043eeb66547175027bf950bd9eeb4eb5e",
-    "seed": "92a4b7740a2b9cb235976fdd5c8e56b538bd8c21d7eb4ae51ab0e9467c597528",
+    "salt": "37222bcb398bddda3ce902957430df1ebbd8128810c4a8f5542c7af9b3ed411b",
+    "seed": "f29a5ef4914f1b1e4a0b0b2c84bb010ffd9a0f3c50dff63e1eadedd9ac1e23ae",
     "directed_shots": 2848,
     "random_shots": 1048576,
     "full_strength": true,
@@ -58,7 +58,7 @@
   "submission": {
     "name": "Baseline",
     "authors": [
-      "sha256.fail"
+      "sha256fail"
     ],
     "kind": "baseline",
     "problem": "bitcoin-mining-v1",
@@ -67,13 +67,13 @@
     "source": "build.py"
   },
   "run": {
-    "started_at": "2026-11-23T07:51:59+00:00",
-    "elapsed_seconds": 122.499,
+    "started_at": "2026-12-22T12:32:07+00:00",
+    "elapsed_seconds": 109.714,
     "workers": 4,
     "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
     "python_version": "3.13.18",
     "numpy_version": "2.5.4",
-    "platform": "Linux-7.0.0-1017-azure-x86_64-with-glibc2.39",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
     "machine": "x86_64"
   }
 }

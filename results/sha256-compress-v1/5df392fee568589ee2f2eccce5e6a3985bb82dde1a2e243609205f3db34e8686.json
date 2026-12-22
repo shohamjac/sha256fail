@@ -28,8 +28,8 @@
   },
   "verification": {
     "sampling": "v1",
-    "salt": "0c26f7e47606860a300f902c852dbaa65cb8c3c1c03ae965a27666869ca55495",
-    "seed": "cf31aa9c082ee3fe2083f5b402e7837460f75502ddf25b0a63dd9c6497f9ec92",
+    "salt": "b12bddfdbf31c8173ee29e2f4d4ee7cd835a7687590f3bdce622aa8388608f5d",
+    "seed": "f30b5d9b98a512911a4bb66826f377a07214e40f1cf93234631405b6085b578a",
     "directed_shots": 1179,
     "random_shots": 1048576,
     "full_strength": true,
@@ -54,21 +54,21 @@
     "kind": "literature",
     "problem": "sha256-compress-v1",
     "path": "submissions/literature-qsha256-measured",
-    "description": "Reconstruction of the garbage-free SHA-256 circuit of the qSHA256 project in its lowest-cost configuration: every Toffoli is a temporary AND, computed once and removed by measurement (Gidney adder, rolling schedule, serial rounds, full uncomputation). Rebuilt by sha256.fail from the project's source at commit 741fe86; the project's own code was not run.",
+    "description": "Reconstruction of the garbage-free SHA-256 circuit of the qSHA256 project in its lowest-cost configuration: every Toffoli is a temporary AND, computed once and removed by measurement (Gidney adder, rolling schedule, serial rounds, full uncomputation). Rebuilt by sha256fail from the project's source at commit 741fe86; the project's own code was not run.",
     "source": "build.py",
     "group": "qSHA256",
     "reference": "https://github.com/icedmoca/qSHA256",
     "reference_commit": "741fe86b4ebdeac97c41fe0058db1985d723d6e1",
-    "reconstructed_by": "sha256.fail"
+    "reconstructed_by": "sha256fail"
   },
   "run": {
-    "started_at": "2026-11-14T10:59:54+00:00",
-    "elapsed_seconds": 3.758,
-    "workers": 128,
+    "started_at": "2026-12-22T12:42:09+00:00",
+    "elapsed_seconds": 16.109,
+    "workers": 4,
     "kickmix_binary_sha256": "3f505732bb3a6427079ef8e2ba9f51bc22a986d3bf02a364f6c033eefd3c37d2",
-    "python_version": "3.13.9",
+    "python_version": "3.13.18",
     "numpy_version": "2.5.4",
-    "platform": "Linux-7.1.3-2-cachyos-x86_64-with-glibc2.43",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
     "machine": "x86_64"
   }
 }
