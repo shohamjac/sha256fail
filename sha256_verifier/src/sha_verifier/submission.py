@@ -262,7 +262,7 @@ def record(submissions_root: pathlib.Path, results_root: pathlib.Path, *, worker
 
 # Pull request comments.
 
-COMMENT_MARKER = '<!-- sha256.fail verification -->'
+COMMENT_MARKER = '<!-- sha256fail verification -->'
 
 
 def _safe(text: object, limit: int = 80) -> str:

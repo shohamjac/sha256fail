@@ -146,7 +146,7 @@ jobs:
         run: |
           head -c 60000 out/comment.md > body.md
           existing=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/comments" --paginate \
-            --jq '.[] | select(.user.login == "github-actions[bot]") | select(.body | startswith("<!-- sha256.fail verification -->")) | .id' | tail -n 1)
+            --jq '.[] | select(.user.login == "github-actions[bot]") | select(.body | startswith("<!-- sha256fail verification -->")) | .id' | tail -n 1)
           if [ -n "$existing" ]; then
             gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$existing" -F body=@body.md > /dev/null
           else

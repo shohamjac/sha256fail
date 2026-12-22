@@ -6,9 +6,9 @@
   "kind": "literature",
   "problem": "bitcoin-mining-v1",
   "path": "submissions/literature-kardashev-cdkm",
-  "description": "Reconstruction of the mining oracle of 'Kardashev scale Quantum Computing for Bitcoin Mining' in its baseline configuration: CDKM ripple-carry adders on one carry ancilla, Ch with one Toffoli per bit and Maj with two, erased by measurement, seven additions per round and three per schedule step, and a 256-bit comparison in 32-bit CDKM slices. The paper hashes a header (three compressions) and gives a gate ledger, not a circuit; this is that design extended to the five compressions of this problem, with a state register per compression and the one message ring rewound between them. Rebuilt by sha256.fail from the paper's Appendix A; the estimator it cites was not public.",
+  "description": "Reconstruction of the mining oracle of 'Kardashev scale Quantum Computing for Bitcoin Mining' in its baseline configuration: CDKM ripple-carry adders on one carry ancilla, Ch with one Toffoli per bit and Maj with two, erased by measurement, seven additions per round and three per schedule step, and a 256-bit comparison in 32-bit CDKM slices. The paper hashes a header (three compressions) and gives a gate ledger, not a circuit; this is that design extended to the five compressions of this problem, with a state register per compression and the one message ring rewound between them. Rebuilt by sha256fail from the paper's Appendix A; the estimator it cites was not public.",
   "source": "build.py",
   "group": "Kardashev",
   "reference": "https://arxiv.org/abs/2603.25519",
-  "reconstructed_by": "sha256.fail"
+  "reconstructed_by": "sha256fail"
 }

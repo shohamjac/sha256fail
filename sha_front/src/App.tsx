@@ -47,7 +47,7 @@ export function App(): ReactElement {
   // new title. Keyed on the route alone, so changing a choice in the hash query is not a view.
   useEffect(() => {
     const page = PAGES.find((p) => p.hash === route);
-    document.title = route === '#/' || !page ? 'sha256.fail' : `${page.label} · sha256.fail`;
+    document.title = route === '#/' || !page ? 'sha256fail' : `${page.label} · sha256fail`;
     trackPageView(route);
   }, [route]);
 
@@ -61,7 +61,7 @@ export function App(): ReactElement {
   return (
     <div className="shell">
       <header className="site-header">
-        <a className="site-name" href={hashForProblem('#/', problem)}>sha256.fail</a>
+        <a className="site-name" href={hashForProblem('#/', problem)}>sha256fail</a>
         <nav className="site-nav" aria-label="Pages">
           {PAGES.map((page) => (
             <a key={page.hash} href={hashForProblem(page.hash, problem)}

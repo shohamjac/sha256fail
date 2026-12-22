@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { noteLink } from './config';
 
-const base = 'https://github.com/shohamjac/sha256.fail/blob/main';
+const base = 'https://github.com/shohamjac/sha256fail/blob/main';
 
 describe('noteLink', () => {
   it('resolves relative links against the submission directory in the repository', () => {

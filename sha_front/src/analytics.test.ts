@@ -5,16 +5,16 @@ const origin = 'https://shohamjac.github.io';
 
 describe('pageLocation', () => {
   it('turns the hash route into a path under the site', () => {
-    expect(pageLocation(origin, '/sha256.fail/', '#/')).toBe(`${origin}/sha256.fail/`);
-    expect(pageLocation(origin, '/sha256.fail/', '#/rules')).toBe(`${origin}/sha256.fail/rules`);
+    expect(pageLocation(origin, '/sha256fail/', '#/')).toBe(`${origin}/sha256fail/`);
+    expect(pageLocation(origin, '/sha256fail/', '#/rules')).toBe(`${origin}/sha256fail/rules`);
   });
 
   it('ignores a trailing index.html', () => {
-    expect(pageLocation(origin, '/sha256.fail/index.html', '#/submit')).toBe(`${origin}/sha256.fail/submit`);
+    expect(pageLocation(origin, '/sha256fail/index.html', '#/submit')).toBe(`${origin}/sha256fail/submit`);
   });
 
   it('works at a domain root', () => {
-    expect(pageLocation('https://sha256.fail', '/', '#/bitcoin')).toBe('https://sha256.fail/bitcoin');
-    expect(pageLocation('https://sha256.fail', '/', '#/')).toBe('https://sha256.fail/');
+    expect(pageLocation('https://example.org', '/', '#/bitcoin')).toBe('https://example.org/bitcoin');
+    expect(pageLocation('https://example.org', '/', '#/')).toBe('https://example.org/');
   });
 });

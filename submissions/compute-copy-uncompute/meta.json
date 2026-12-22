@@ -1,7 +1,7 @@
 {
   "name": "Compute, copy, uncompute",
   "authors": [
-    "sha256.fail"
+    "sha256fail"
   ],
   "kind": "baseline",
   "problem": "sha256-compress-v1",
